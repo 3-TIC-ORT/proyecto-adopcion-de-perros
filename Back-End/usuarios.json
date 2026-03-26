@@ -1,0 +1,38 @@
+[
+  {
+    "correo": "49876490@est.ort.edu.ar",
+    "fecha": "2009-11-12",
+    "nombre": "",
+    "contraseña": ""
+  },
+  {
+    "correo": "juna@gmail.com",
+    "genero": "Femenino",
+    "fecha": "2011-04-03",
+    "nombre": "Juan",
+    "contraseña": "11984"
+  },
+  {
+    "correo": "eliseobiset@gmail.com",
+    "genero": "",
+    "fecha": "",
+    "nombre": "eliseo",
+    "contraseña": "2025"
+  },
+  {
+    "correo": "eliseobiset@gmail.com",
+    "genero": "Masculino",
+    "fecha": "2010-03-03",
+    "nombre": "eliseo",
+    "contraseña": "2025"
+  },
+  {
+    "correo": "1997@gmail.com",
+    "genero": "Masculino",
+    "fecha": "1997-09-03",
+    "nombre": "1997",
+    "contraseña": "1997"
+  },
+  {
+  }
+]

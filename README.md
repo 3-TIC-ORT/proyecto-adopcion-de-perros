@@ -1,5 +1,7 @@
-Integrantes: 
+Integrantes:
 Abril Avalos - TIMI
-Sofia Sturzenegger - Front-End
+Sofia Sturzenegger - Front End
+Eliseo Biset - Back End
 
-Link al Figma: https://www.figma.com/design/kPio5lHhK5mafEFcLJzbQi/Proyecto-perros?node-id=0-1&t=6Hud7B5WPCYGFo2k-1 
+
+Link al Figma: https://www.figma.com/design/kK5NKfng2Wvaftix0g8FLy/Untitled?node-id=0-1&p=f&t=Q7nmKYL6kFiFS89M-0 
